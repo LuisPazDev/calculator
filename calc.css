@@ -1,0 +1,19 @@
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;min-height:100svh;display:grid;place-items:center;background:#e8edea;color:#213935;font:16px system-ui}
+main{width:min(92vw,390px);padding:16px 0}
+header,footer{padding:15px 4px;line-height:1.55}
+footer{font-size:14px;color:#415854;text-align:center}
+section{border-radius:28px;background:#102f2c;color:white;padding:18px;box-shadow:0 20px 35px #13373326}
+.display{text-align:right;background:#1e433f;padding:18px 14px;border-radius:16px;margin-bottom:14px}
+#expression,output{display:block;white-space:nowrap;overflow:auto;font-variant-numeric:tabular-nums}
+#expression{height:30px;color:#c4e2da}
+output{font-size:clamp(30px,10vw,46px);min-height:1.4em;line-height:1.4}
+output.compact{font-size:22px;min-height:clamp(42px,14vw,64px);white-space:normal;overflow-wrap:anywhere}
+#keys{display:grid;grid-template-columns:repeat(4,1fr);gap:9px}
+button{background:#274744;color:white;border:0;border-radius:15px;min-height:clamp(48px,8svh,68px);font:500 24px system-ui;cursor:pointer;touch-action:manipulation}
+button[data-k]{color:#142b22;background:#b3d6cb}
+button:last-child{background:#dfef75}
+button:hover{filter:brightness(1.18)}
+button:active{transform:scale(.96)}
+button:focus-visible{outline:3px solid #ffcb71;outline-offset:2px}
+.wide{grid-column:span 2}
