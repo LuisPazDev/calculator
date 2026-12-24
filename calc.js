@@ -53,7 +53,7 @@ if (typeof document !== 'undefined') {
         if (!current.includes('.')) value+=current?'.':'0.';
       } else value+=k;
     }
-    screen.textContent=value||'0';
+    screen.classList.toggle('error',error);screen.textContent=value||'0';
     screen.classList.toggle('compact',value.length>9);
     screen.scrollLeft=screen.scrollWidth;
     history.scrollLeft=history.scrollWidth;
