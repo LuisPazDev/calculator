@@ -1,4 +1,4 @@
-# Calculator · Luis Paz Dev
+# Calculator · LuisPazDev
 
 [Open Calculator](https://luispazdev.github.io/calculator/)
 
